@@ -9,11 +9,11 @@ $(window).scroll(function(){
 $(document).on('click','.lavel_menu_toggle',function(){
   $('.gojek-header-right').stop().slideToggle();
   $(this).stop().toggleClass('open');
-}) 
+});
 $('.menu-icon').click(function(){
   $('.gojek-header-right').stop().slideUp();
   $('.lavel_menu_toggle').removeClass('open')
-})
+});
 $(document).on('click','.gojek-header ul li.have_dropdown > a',function(){
   $(this).toggleClass('open');
   $(this).next('.taxi-lavel-menu').slideToggle();
@@ -50,7 +50,7 @@ $('.about-section-of .seodata_toggle').click(function(){
 $('.flutter_button').click(function(){
   $(this).closest('.services-banner').toggleClass('open');
   $('.flutter-tech').toggleClass('active');
-})
+});
 $(document).on('click', '.screens .TABROW .TAB', function() {
   $('.screens .TABROW .TAB').removeClass('active');
   $(this).addClass('active');
