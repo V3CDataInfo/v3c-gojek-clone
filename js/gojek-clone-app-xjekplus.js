@@ -1,4 +1,6 @@
-$(window).scrollTop(1)
+
+document.addEventListener("jquery:ready", function () {
+  $(window).scrollTop(1)
 $(window).scroll(function(){
   var sticky = $('.gojek-header'),
   scroll = $(window).scrollTop();
@@ -57,4 +59,5 @@ $(document).on('click', '.screens .TABROW .TAB', function() {
   DATAAPP = $(this).attr('data-app');
   $('.screens ul').removeClass('active');
   $('.screens').find('#' + DATAAPP).addClass('active');
+});
 });
