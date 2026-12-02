@@ -1,12 +1,21 @@
+(function () {
+  function toggleSticky() {
+    var header = document.querySelector('.gojek-header');
+    if (!header) return;
+
+    var scrollY = window.pageYOffset || document.documentElement.scrollTop;
+    header.classList.toggle('fixed', scrollY >= 100);
+  }
+
+  window.addEventListener('scroll', toggleSticky, { passive: true });
+  window.addEventListener('load', toggleSticky);
+  window.addEventListener('pageshow', toggleSticky);
+  document.addEventListener('DOMContentLoaded', toggleSticky);
+
+  toggleSticky();
+})();
 
 document.addEventListener("jquery:ready", function () {
-  $(window).scrollTop(1)
-$(window).scroll(function(){
-  var sticky = $('.gojek-header'),
-  scroll = $(window).scrollTop();
-  if (scroll >= 100) sticky.addClass('fixed');
-  else sticky.removeClass('fixed');
-});
 
 $(document).on('click','.lavel_menu_toggle',function(){
   $('.gojek-header-right').stop().slideToggle();
