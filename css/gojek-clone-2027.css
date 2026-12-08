@@ -4138,19 +4138,19 @@ ul.services-tabs li img {
 .catrow:nth-child(5) ul.colum-1 li::before {
     background-color: #2ea043;
 }
-
+.catrow:nth-child(2) h4::before,
 .catrow:nth-child(2) h3::before {
     background-color: #f0791f;
 }
-
+.catrow:nth-child(3) h4::before,
 .catrow:nth-child(3) h3::before {
     background-color: #6a3fd6;
 }
-
+.catrow:nth-child(4) h4::before,
 .catrow:nth-child(4) h3::before {
     background-color: #1f6de0;
 }
-
+.catrow:nth-child(5) h4::before,
 .catrow:nth-child(5) h3::before {
     background-color: #2ea043;
 }
@@ -7292,11 +7292,6 @@ ul.sitemap.advance_component li.full_width .main-cat-block p {
 .tab__content ul li i {
     font-size: 40px;
 }
-
-.tab__content ul li i::before {
-    color: #000;
-}
-
 .tab__content ul li .icon-home-check {
     font-size: 20px;
     color: var(--theme);
@@ -7306,7 +7301,7 @@ ul.sitemap.advance_component li.full_width .main-cat-block p {
 .tab__content ul li h5 {
     color: #000;
     font-size: 16px;
-    font-weight: 600;
+    font-weight: 700;
     display: block;
     text-transform: capitalize;
     line-height: 20px;
