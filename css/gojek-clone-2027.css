@@ -3963,7 +3963,6 @@ ul.services-tabs li img {
 /* _________________________________________ */
 .script-package-section {
     padding: 50px 0;
-    background-color: rgb(240, 243, 253, 0.5);
 }
 
 .script-package-inner {
@@ -10758,6 +10757,7 @@ img {
 
 /* -------------------------------------------------------- */
 .tstack{
+    background: #f8f8f8;
     padding: 50px 0;
 }
 .tstack_inner{
@@ -10787,7 +10787,8 @@ img {
     display: flex;
     /* justify-content: space-between; */
     gap: 15px;
-    box-shadow: rgba(20, 30, 70, 0.06) 0px 0 24px;
+    /* box-shadow: rgba(20, 30, 70, 0.06) 0px 0 24px; */
+    background-color: #fff;
 }
 
 .tstack-icons {
@@ -10838,6 +10839,149 @@ img {
     opacity: .22;
     pointer-events: none;
 }
+/* _------------------------------------------ */
+.revenue{
+    background-color: var(--main-light);
+    padding: 45px 0;
+}
+.revenue_inner{
+    max-width: 1310px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+.revenue-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+.rev-card {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 10px 24px rgba(20,30,70,0.06);
+    justify-content: space-between;
+    align-items: flex-start;
+    border-radius: 12px;
+    -webkit-border-radius: 22px;
+    -moz-border-radius: 12px;
+    -ms-border-radius: 12px;
+    -o-border-radius: 12px;
+    border: 1px solid #eef0f5;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.rev-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    border-radius: 22px 0 0 22px;
+    -webkit-border-radius: 22px 0 0 22px;
+    -moz-border-radius: 22px 0 0 22px;
+    -ms-border-radius: 22px 0 0 22px;
+    -o-border-radius: 22px 0 0 22px;
+}
+.rev-card-top{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.rev-card.rc1::before {
+    background: #1682d8;
+}
+.rev-card.rc2::before {
+    background: #12b57e;
+}
+.rev-card.rc3::before {
+    background: #7b57f2;
+}
+.rev-card.rc4::before {
+    background: #fc9a27;
+}
+.rev-card.rc5::before {
+    background: #19b5ee;
+}
+.rev-card.rc6::before {
+    background: #fc6190;
+}
+.rev-icon {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    background-color: #edf4fd;
+}
+.rev-icon img{
+    height: 45px;
+}
+.rev-title {
+    font-size: 18px;
+    color: #000;
+    line-height: 1.2em;
+    display: block;
+    font-weight: 800;
+    margin: 0 0 5px;
+    text-align: left;
+}
+.rev-example {
+    font-size: 15px;
+    background: #f4f6fb;
+    border-radius: 7px;
+    padding: 10px 10px;
+    color: #0a1f5c;
+    font-weight: 500;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px;
+    text-align: justify;
+}
+.rev-card.rc1 .rev-icon {
+    background: #eef5fd;
+}
+.rev-card.rc2 .rev-icon {
+    background: #eaf8f5;
+}
+.rev-card.rc3 .rev-icon {
+    background: #f2f0fd;
+}
+.rev-card.rc4 .rev-icon {
+    background: #fef5ea;
+}
+.rev-card.rc5 .rev-icon {
+    background: #eff8fe;
+}
+.rev-card.rc6 .rev-icon {
+    background: #fcedf2;
+}
+.rev-card.rc1 .rev-icon {
+    background: #eef5fd;
+}
+.rev-card.rc2 .rev-example {
+    background: #eaf8f5;
+}
+.rev-card.rc3 .rev-example {
+    background: #f2f0fd;
+}
+.rev-card.rc4 .rev-example {
+    background: #fef5ea;
+}
+.rev-card.rc5 .rev-example {
+    background: #eff8fe;
+}
+.rev-card.rc6 .rev-example {
+    background: #fcedf2;
+}
+/* _------------------------------------------ */
 /* .tstack-swift { background: #fff2ec; }
 .tstack-java { background: #edf4fe; }
 .tstack-php { background: #f2f2fd; }
@@ -11762,6 +11906,9 @@ img {
     }
     .tstack-grid {
         grid-template-columns: repeat(3, 1fr);
+    }
+    .revenue-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
@@ -12730,6 +12877,12 @@ img {
     }
     .tstack-card{
         flex-direction: column;
+    }
+    .revenue-grid {
+        grid-template-columns: 100%;
+    }
+    .pricing__table tbody td {
+        height: 35px;
     }
 }
 
