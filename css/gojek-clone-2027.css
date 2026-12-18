@@ -8297,6 +8297,7 @@ article p {
     grid-template-columns: 1fr 1fr;
     gap: 20px;
     margin-top: 30px;
+    align-items: flex-start;
 }
 
 .faq ul.faqdata.active {
@@ -8320,10 +8321,8 @@ article p {
     -o-transition: all 0.3s ease-in-out;
 }
 
-.faq ul.faqdata li>a,
-.faq ul.faqdata li>strong,
-.faq ul.faqdata li>h4,
-.faq ul.faqdata li>h2 {
+
+.faq ul.faqdata li .faq-question >* {
     width: 100%;
     border: none;
     outline: none;
@@ -8337,14 +8336,36 @@ article p {
     gap: 15px;
     margin: 0;
     position: relative;
-    padding-left: 50px;
+    padding-left: 45px;
     font-size: 16px;
     min-height: 40px;
     color: #000;
+    cursor: pointer;
+    padding-right: 33px;
 }
-
-.faq ul.faqdata li>h4::before,
-.faq ul.faqdata li>h2::before {
+.faq ul.faqdata li .faq-question >*::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--primary-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--btn-primary-bg);
+    font-size: 22px;
+    font-weight: 700;
+    transition: .3s;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+.faq ul.faqdata li .faq-question >*::before {
     content: 'Q';
     position: absolute;
     left: -6px;
@@ -8366,6 +8387,12 @@ article p {
     flex-shrink: 0;
     transition: transform 0.25s ease;
 }
+.faq ul.faqdata li.open .faq-question >*::after {
+    content: "−";
+    background: var(--btn-primary-bg);
+    color: #fff;
+    border-color: var(--btn-primary-bg);
+}
 
 .faq ul.faqdata li.double-column {
     margin-bottom: 0;
@@ -8377,12 +8404,15 @@ article p {
     border-radius: 5px 5px 0px 0px;
 }
 
-.faq ul.faqdata li p {
+.f_ans_div {
     border-top: 1px solid var(--line);
     padding-top: 15px;
     margin: 0;
-}
 
+}
+.f_ans_div{
+    display: none;
+}
 .faq ul.faqdata li span {
     display: block;
 }
@@ -8390,7 +8420,29 @@ article p {
 .faq ul.faqdata li span b a::after {
     display: none
 }
-
+.__list span{
+    display: block;
+    font-size: 15px;
+    color: #333;
+    text-align: left;
+    line-height: 22px;
+    position: relative;
+    margin: 0 0 6px 0;
+}
+.__list span::before {
+    content: '';
+    width: 100%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--primary);
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 2px;
+}
+.faq ul.faqdata li.open .f_ans_div {
+    display: block;
+}
 /*******************************************/
 .single-video .head-style::after {
     left: 0;
@@ -13101,6 +13153,8 @@ img {
         gap: 1vw;
         padding: 1vw;
         font-size: 1.5vw;
+    }
+    .comparison .winner-col {
         border-inline: 1px solid #2f55d4;
     }
     .comparison .tablecard {
