@@ -13239,6 +13239,11 @@ img {
         gap: 1vw;
         padding: 1vw;
         font-size: 1.5vw;
+        text-align: left;
+    }
+        .services-banner-design h3, .services-banner-design h4, .services-banner-design .design-caption>strong, .services-banner-design .design-caption .small-banner-title {
+        font-size: 2vw;
+        line-height: 3vw;
     }
     .comparison .winner-col {
         border-inline: 1px solid #2f55d4;
